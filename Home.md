@@ -2,16 +2,17 @@ Welcome to the Serenity wiki!
 
 Navigation flow
 1. Drawer navigation
-* Home page
+ * Home page
   2. Bottom Navigation
-    3. Stack Navigator
+
+  3. Stack Navigator
      * Home
-     * Playlists
+      * Playlists
    * Search
- 3. Stack Navigator
-     * Albums
-     * Playlists
+   4. Stack Navigator
+      * Albums
+      * Playlists
    * Offline
-* Profile page
-* Settings Page
+ * Profile page
+ * Settings Page
 
